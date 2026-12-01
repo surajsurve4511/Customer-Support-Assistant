@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Customer-Support-Assistant in your research, enterprise support training, or software, please cite it using the metadata below."
+title: "Customer-Support-Assistant: Role-Based AI Support Simulator & Anti-Hallucination Policy RAG Platform"
+version: 0.1.0
+date-released: 2026-12-01
+authors:
+  - family-names: "Surve"
+    given-names: "Suraj Prakash"
+    alias: "surajsurve4511"
+repository-code: "https://github.com/surajsurve4511/Customer-Support-Assistant"
+url: "https://github.com/surajsurve4511/Customer-Support-Assistant"
+license: "AGPL-3.0-or-later"
+keywords:
+  - customer-support-ai
+  - rag-engine
+  - role-based-access-control
+  - anti-hallucination
+  - fastapi
+  - react-typescript
+  - support-simulator
